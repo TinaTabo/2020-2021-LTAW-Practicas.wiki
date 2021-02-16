@@ -2,23 +2,31 @@
 # Welcome to the 2020-2021-LTAW-Practicas wiki! 
  
 ## Contenidos 
- * Práctica 1: Node.js
- * Práctica 2: Django
- * Práctica 3: Interacción Cliente-Servidor
- * Práctica 4: WebSockets
- * Práctica 5: Electron
+ * Curriculum Vitae
+ * Equipo Utilizado
+ * Enlaces Externos
+ * Licencia
 
 ## CV - Cristina Taboada  
  * León, España
 
 Soy una futura ingeniera en sistemas audiovisuales y multimedia nacida en 1998.  
 
-Siempre me ha gustado la música y las nuevas tecnologías, por lo que mi objetivo es orientar la carrera.
+Siempre me ha gustado la música y las nuevas tecnologías, por lo que mi objetivo es orientar la carrera  
+a la producción de espectáculos en vivo o televisión.  
+También me atrae todo lo relacionado con el diseño web y la animación.
 
-I practiced martial arts (judo, aikido and karate) for years.
+### Idiomas
+ * **Inglés:** Nivel B1
+ * **Francés:** Básico
+ * **Portugués:** Básico
+ * **Coreano:** Iniciando
 
+### Habilidades técnicas  
+> GNU-Linux, electrónica, telecomunicaciones, programación (ADA, Python, C,...), prototipado, diseño, edición, diseño-3D
 
-
+### Otras habilidades
+> Hablar en público, Enseñanza/tutoría, resolución creativa de problemas, creatividad, documentación, investigación, aprendizaje
 
 ## Equipo utilizado (Descripción)  
 Para la realización de estas prácticas se ha utilizado un portátil con las siguientes  
@@ -34,9 +42,3 @@ especificaciones:
 
 ## Licencia  
 ![Licencia](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P0/licencia.png?raw=true)
-
-Por hacer:
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a 
-tus redes sociales u otras páginas personales
-
