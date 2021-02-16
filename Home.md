@@ -1,7 +1,7 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!
+![Portada](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P0/portada.jpg?raw=true)  
+# Welcome to the 2020-2021-LTAW-Practicas wiki!
 
 Por hacer:
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a 
 tus redes sociales u otras páginas personales
