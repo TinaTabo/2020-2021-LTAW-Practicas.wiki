@@ -1,4 +1,4 @@
-[Home](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/wiki)
+[Página Principal](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/wiki)
 
 ## Documentación
 
