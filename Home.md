@@ -2,7 +2,7 @@
 # Welcome to the 2020-2021-LTAW-Practicas wiki! 
  
 ## Contenidos 
- * Curriculum Vitae
+ * [Curriculum Vitae](#cv---cristina-taboada)
  * Equipo Utilizado
  * Enlaces Externos
  * Licencia
