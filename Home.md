@@ -3,9 +3,9 @@
  
 ## Contenidos 
  * [Curriculum Vitae](#cv---cristina-taboada)
- * Equipo Utilizado
- * Enlaces Externos
- * Licencia
+ * [Equipo Utilizado](#equipo-utilizado-descripci%C3%B3n)
+ * [Enlaces Externos](#enlaces-externos)
+ * [Licencia](#licencia)
 
 ## CV - Cristina Taboada  
  * León, España
