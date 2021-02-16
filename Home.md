@@ -16,6 +16,13 @@ Siempre me ha gustado la música y las nuevas tecnologías, por lo que mi objeti
 a la producción de espectáculos en vivo o televisión.  
 También me atrae todo lo relacionado con el diseño web y la animación.
 
+Este va a ser mi último cuatrimestre en la URJC, con el siguiente **horario**:  
+|         | lunes | martes| miercoles| jueves | viernes |
+|---------|-------|------|------|------|------|
+|  9:00 |   TTI   |   TTI  |      |      |     |
+|  11:00 |   LTAW   |   DAV  |   ESAV  |      |  ESAV  |
+|  13:00 |   DAV   |   LTAW  |      |      |     |
+
 ### Idiomas
  * **Inglés:** Nivel B1
  * **Francés:** Básico
