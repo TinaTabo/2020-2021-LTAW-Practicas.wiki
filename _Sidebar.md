@@ -2,7 +2,7 @@
 
 ## Documentación
 
-* Práctica 1
+* [Práctica 1](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/wiki/P1)
 * Práctica 2
 * Práctica 3
 * Práctica 4
