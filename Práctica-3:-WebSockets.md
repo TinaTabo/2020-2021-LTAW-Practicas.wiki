@@ -1,5 +1,4 @@
 ![Portada](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P0/portada.jpg?raw=true)  
-# Práctica 3: WebSockets
 
 ## Contenidos 
  * [Documentación Técnica](#documentaci%C3%B3n-t%C3%A9cnica)
