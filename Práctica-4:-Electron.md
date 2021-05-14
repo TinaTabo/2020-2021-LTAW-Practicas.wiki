@@ -481,7 +481,8 @@ Lo primero de todo es instalar en nuestro ordenador los paquetes node de los que
 * express
 * socket.io
 * electron
-* electron-builder --save-dev  
+* electron-builder --save-dev 
+ 
 Para utilizar esta aplicación, lo primero que se debe hacer es descargar en nuestro ordenador la carpeta P4 que encontrarás en `https://github.com/TinaTabo/2020-2021-LTAW-Practicas/tree/main/P4`(Puedes omitir la carpeta S10, no la vamos a utilizar) y guardarlos en una única carpeta:  
   
 ![ImgCarpeta](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P4/wiki/carpeta.PNG)  
