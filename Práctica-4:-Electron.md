@@ -471,7 +471,7 @@ h1, h2{
 La implementación del cliente es el mismo que el creado en la P3.
 
 ### Mejoras
-* Se ha añadido la posibilidad de empaquetar la app en los S.O. Linux y Windows mediante el comando `npm start`.  
+* Se ha añadido la posibilidad de empaquetar la app en los S.O. Linux y Windows mediante el comando `npm run dist`.  
 * Se muestra más información del sistema: arquitectura, directorio,...
 
 ## Manual de Usuario - ¡BangChat!
