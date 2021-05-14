@@ -475,25 +475,13 @@ La implementación del cliente es el mismo que el creado en la P3.
 * Se muestra más información del sistema: arquitectura, directorio,...
 
 ## Manual de Usuario - ¡BangChat!
-Lo primero de todo es instalar en nuestro ordenador los paquetes node de los que depende el funcionamiento de BangChat. Para ellos basta con ejecutar en el terminal (localizado en la carpeta donde se guardarán los archivos de la práctica) los siguientes comandos:  
-```javascript
-npm i websocket
-```
-```javascript
-npm i colors
-```
-```javascript
-npm i express
-```
-```javascript
-npm i socket.io
-```  
-```javascript
-npm i electron
-```  
-```javascript
-npm i electron-builder --save-dev
-```
+Lo primero de todo es instalar en nuestro ordenador los paquetes node de los que depende el funcionamiento de BangChat. Para ellos basta con ejecutar en el terminal (localizado en la carpeta donde se guardarán los archivos de la práctica) el comando `npm install`. Se instalaran las siguientes dependencias:  
+* websocket
+* colors
+* express
+* socket.io
+* electron
+* electron-builder --save-dev  
 Para utilizar esta aplicación, lo primero que se debe hacer es descargar en nuestro ordenador la carpeta P4 que encontrarás en `https://github.com/TinaTabo/2020-2021-LTAW-Practicas/tree/main/P4`(Puedes omitir la carpeta S10, no la vamos a utilizar) y guardarlos en una única carpeta:  
   
 ![ImgCarpeta](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P4/wiki/carpeta.PNG)  
