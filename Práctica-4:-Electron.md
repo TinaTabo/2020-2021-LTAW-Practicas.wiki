@@ -497,7 +497,7 @@ A continuación se abre la ventana de la aplicación ¡Ya hemos arrancado el ser
   
 Podemos ver que la aplicación muestra la información del sistema, los usuarios conectados actualmente, la url a la que se debe conectar un usuario desde otro dispositivo distinto al que ha lanzado el servidor y el display con el registro de las interacciones de los usuarios con el chat, así como el botón de pruebas.
 
-Ahora para empezar a chatear, igual que hacíamos en la P3, abrimos el **navegador Firefox** o **Chrome**, buscamos la url: `localhost:9000` y... ¡TACHÁNNN!:  
+Ahora para empezar a chatear, igual que hacíamos en la P3, abrimos el **navegador Firefox** o **Chrome** (NOTA: En Firefox en mi ordenador solo me deja conectar un usuario al chat, en cambio en Chrome puedo conectar todos los que quiera), buscamos la url: `localhost:9000` y... ¡TACHÁNNN!:  
 
 ![Imgchat](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P3/wiki/Captura.PNG)
 
