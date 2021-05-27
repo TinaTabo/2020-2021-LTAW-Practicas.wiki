@@ -580,7 +580,8 @@ Cada artículo, formulario y carrito constan de una página HTML que muestran su
 
 ### Mejoras
 * El stock de los diferentes productos se actualiza en la base de datos después de realizar una compra.
-* La base de datos correspondiente a los productos de la tienda añade un nuevo apartado --> ¡DESCUENTO! en el que podremos encontrar la cantidad ahorrada por la compra del producto en la super sección de descuento de The Ultimate Music Shop.
+* La base de datos correspondiente a los productos de la tienda añade un nuevo apartado --> ¡DESCUENTO! en el que podremos encontrar la cantidad ahorrada por la compra del producto en la super sección de descuento de The Ultimate Music Shop.  
+* Creación de un nuevo registro json con el inventario de la tienda para ver las modificaciones que se han realizado tras hacer un pedido respecto al registro original.
 
 ## Manual de Usuario - ¡Las Super-Ofertas de The Ultimate Music Shop!
 Para ejecutar e interactuar con la tienda, lo primero que se debe hacer es descargar en nuestro ordenador la carpeta P2 que encontrarás en https://github.com/TinaTabo/2020-2021-LTAW-Practicas/tree/main/P2(Puedes omitir las carpetas L5, S5, S6, y S7, no las vamos a utilizar) y guardarlos en una única carpeta:
