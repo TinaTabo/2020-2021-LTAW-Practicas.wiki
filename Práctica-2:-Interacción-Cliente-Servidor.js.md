@@ -594,7 +594,7 @@ node tienda.js
 ```
 
 ¡Ya hemos arrancado el servidor de la tienda!  
-Ahora para poder usarla, abrimos el **navegador Firefox**, buscamos la url: `localhost:9000` y... ¡ya podemos aprovecharnos de las fabulosas ofertas de The Ultimate Music Shop1, No te gastes mucho:stuck_out_tongue_winking_eye:  
+Ahora para poder usarla, abrimos el **navegador Firefox**, buscamos la url: `localhost:9000` y... ¡ya podemos aprovecharnos de las fabulosas ofertas de The Ultimate Music Shop!, No te gastes mucho:stuck_out_tongue_winking_eye:  
 
 ## Licencia  
 ![Licencia](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/blob/main/P0/licencia.png?raw=true)
